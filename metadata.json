@@ -1,0 +1,6 @@
+{
+  "name": "وصل",
+  "description": "تطبيق تعارف وتواصل اجتماعي عربي بواجهة داكنة أنيقة وقاعدة بيانات محلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

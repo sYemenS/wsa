@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="500dp"
+    android:viewportWidth="400"
+    android:viewportHeight="500">
+    <!-- Warm cozy café ambient backdrop -->
+    <path android:pathData="M0,0h400v500h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="360"
+                android:endY="500"
+                android:startX="40"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF161024" android:offset="0.0" />
+                <item android:color="#FF291A36" android:offset="0.52" />
+                <item android:color="#FF4A251B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft warm bokeh circles -->
+    <path android:fillAlpha="0.24" android:fillColor="#FFFF6D00" android:pathData="M88,112 m-56,0 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0" />
+    <path android:fillAlpha="0.18" android:fillColor="#FF6236FF" android:pathData="M312,132 m-74,0 a74,74 0 1,0 148,0 a74,74 0 1,0 -148,0" />
+    <path android:fillAlpha="0.22" android:fillColor="#FFFEAC5E" android:pathData="M240,86 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <!-- Wooden cafe table -->
+    <path android:fillColor="#FF120D1A" android:pathData="M0,348 L400,348 L400,500 L0,500 Z" />
+    <path android:fillColor="#FF241930" android:pathData="M0,348 L400,348 L400,362 L0,362 Z" />
+    <!-- Ceramic coffee cup & saucer -->
+    <path android:fillColor="#FF3B2E52" android:pathData="M110,362 C110,378 290,378 290,362 Z" />
+    <path android:fillColor="#FFEDE7F6" android:pathData="M132,254 L268,254 L254,352 C252,364 148,364 146,352 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M262,272 C298,272 298,326 258,326"
+        android:strokeColor="#FFEDE7F6"
+        android:strokeWidth="14" />
+    <!-- Espresso glow inside cup -->
+    <path android:fillColor="#FF6B3A26" android:pathData="M140,254 C140,244 260,244 260,254 C260,264 140,264 140,254 Z" />
+    <!-- Rising stylized steam ribbons -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M174,230 C162,202 188,182 174,154"
+        android:strokeAlpha="0.65"
+        android:strokeColor="#FFFEAC5E"
+        android:strokeLineCap="round"
+        android:strokeWidth="7" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M204,224 C192,190 220,172 204,136"
+        android:strokeAlpha="0.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M234,232 C222,206 246,188 234,160"
+        android:strokeAlpha="0.55"
+        android:strokeColor="#FF9191E9"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+</vector>

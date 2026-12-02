@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="500dp"
+    android:viewportWidth="400"
+    android:viewportHeight="500">
+    <!-- Midnight city sky gradient -->
+    <path android:pathData="M0,0h400v500h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="200"
+                android:endY="500"
+                android:startX="200"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF0A081A" android:offset="0.0" />
+                <item android:color="#FF1E1442" android:offset="0.48" />
+                <item android:color="#FF4C237A" android:offset="0.78" />
+                <item android:color="#FFFF6D00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glowing moon / horizon aura -->
+    <path
+        android:fillAlpha="0.35"
+        android:fillColor="#FFFF6D00"
+        android:pathData="M285,155 m-68,0 a68,68 0 1,0 136,0 a68,68 0 1,0 -136,0" />
+    <path
+        android:fillColor="#FFFEAC5E"
+        android:pathData="M285,155 m-36,0 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0" />
+    <!-- Subtle stars -->
+    <path android:fillColor="#CCFFFFFF" android:pathData="M62,74 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#99FFFFFF" android:pathData="M138,52 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path android:fillColor="#CCFFFFFF" android:pathData="M204,88 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#AA9191E9" android:pathData="M342,64 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#99FFFFFF" android:pathData="M95,128 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <!-- Far skyline -->
+    <path
+        android:fillColor="#FF15102C"
+        android:pathData="M0,330 L32,330 L32,278 L66,278 L66,310 L96,310 L96,245 L132,245 L132,292 L168,292 L168,218 L208,218 L208,285 L252,285 L252,240 L294,240 L294,300 L338,300 L338,262 L374,262 L374,315 L400,315 L400,500 L0,500 Z" />
+    <!-- Foreground towers -->
+    <path
+        android:fillColor="#FF090714"
+        android:pathData="M0,375 L46,375 L46,312 L88,312 L88,358 L128,358 L128,288 L175,288 L175,346 L224,346 L224,274 L268,274 L268,342 L318,342 L318,304 L366,304 L366,365 L400,365 L400,500 L0,500 Z" />
+    <!-- Lit purple & amber windows -->
+    <path android:fillColor="#FFFEAC5E" android:pathData="M140,308h8v8h-8zM156,308h8v8h-8zM140,326h8v8h-8zM236,292h8v8h-8zM252,292h8v8h-8zM236,312h8v8h-8zM58,330h7v7h-7zM332,320h8v8h-8zM348,320h8v8h-8z" />
+    <path android:fillColor="#FF9191E9" android:pathData="M156,326h8v8h-8zM140,344h8v8h-8zM252,312h8v8h-8zM236,332h8v8h-8zM72,330h7v7h-7zM332,338h8v8h-8z" />
+    <!-- Reflection line -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#FF6236FF"
+        android:pathData="M0,432 L400,432 L400,500 L0,500 Z" />
+</vector>

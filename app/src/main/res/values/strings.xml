@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">وصل</string>
+
+    <!-- التنقل السفلي -->
+    <string name="nav_cards">استكشاف</string>
+    <string name="nav_pairs">التطابقات</string>
+    <string name="nav_chats">المحادثات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- المصادقة -->
+    <string name="auth_slogan">اكتشف أصدقاء\nجدد بالقرب منك</string>
+    <string name="auth_subtitle">تواصل مع أشخاص يشاركونك الاهتمامات بأسلوب عصري وآمن</string>
+    <string name="auth_email_label">البريد الإلكتروني</string>
+    <string name="auth_password_label">كلمة المرور</string>
+    <string name="auth_sign_in">تسجيل الدخول</string>
+    <string name="auth_create_account">إنشاء حساب جديد</string>
+    <string name="auth_quick_entry">الدخول السريع (حساب تجريبي)</string>
+    <string name="auth_privacy_notice">بتسجيل الدخول فإنك توافق على سياسة الخصوصية</string>
+    <string name="auth_privacy_title">سياسة الخصوصية</string>
+    <string name="auth_privacy_body">يحفظ تطبيق وصل بياناتك محلياً على جهازك فقط. يمكنك تعديل بياناتك أو حذف حسابك بالكامل في أي وقت من شاشة الإعدادات.</string>
+    <string name="auth_error_invalid_email">يرجى إدخال بريد إلكتروني صحيح</string>
+    <string name="auth_error_short_password">كلمة المرور يجب أن تكون 4 أحرف على الأقل</string>
+    <string name="auth_error_wrong_credentials">بيانات الدخول غير صحيحة</string>
+    <string name="auth_error_email_exists">هذا البريد مسجل بالفعل، جرّب تسجيل الدخول</string>
+
+    <!-- التسجيل التدريجي -->
+    <string name="reg_step_gender_title">اختر جنسك</string>
+    <string name="reg_step_pref_title">من تبحث عن التعرف عليهم؟</string>
+    <string name="reg_step_age_title">حدد عمرك والعمر المفضل</string>
+    <string name="reg_step_name_title">ما اسمك؟</string>
+    <string name="reg_step_photos_title">أضف صورك الشخصية</string>
+    <string name="reg_step_review_title">تأكد من صحة بياناتك</string>
+    <string name="reg_btn_next">التالي</string>
+    <string name="reg_btn_back">رجوع</string>
+    <string name="reg_btn_done">إنهاء والبدء</string>
+
+    <!-- الجنس والتفضيلات -->
+    <string name="gender_male">ذكر</string>
+    <string name="gender_female">أنثى</string>
+    <string name="pref_gender_male">الرجال</string>
+    <string name="pref_gender_female">النساء</string>
+    <string name="pref_gender_everyone">الجميع</string>
+
+    <!-- الاستكشاف والبطاقات -->
+    <string name="cards_empty_title">لا يوجد مستخدمون آخرون حالياً</string>
+    <string name="cards_empty_subtitle">جرّب توسيع نطاق العمر أو المسافة من الإعدادات، أو أعد عرض البطاقات.</string>
+    <string name="cards_reload_action">إعادة تحميل البطاقات</string>
+    <string name="cards_like_stamp">إعجاب</string>
+    <string name="cards_skip_stamp">تخطي</string>
+    <string name="match_title">إنه تطابق!</string>
+    <string name="match_subtitle">أنت و %1$s أعجبتما ببعضكما البعض</string>
+    <string name="match_start_chat">ابدأ المحادثة الآن</string>
+    <string name="match_keep_swiping">العودة للاستكشاف</string>
+
+    <!-- التطابقات -->
+    <string name="pairs_title">التطابقات</string>
+    <string name="pairs_empty_title">لا توجد تطابقات جديدة بعد</string>
+    <string name="pairs_empty_subtitle">استمر في استكشاف البطاقات للعثور على تطابقات جديدة!</string>
+    <string name="pairs_new_badge">تطابق جديد</string>
+
+    <!-- المحادثات والدردشة -->
+    <string name="chats_title">المحادثات</string>
+    <string name="chats_empty_title">لا توجد محادثات نشطة بعد</string>
+    <string name="chats_empty_subtitle">ابدأ المحادثة مع أحد المتطابقين الآن!</string>
+    <string name="chat_input_hint">اكتب رسالة...</string>
+    <string name="chat_no_messages">لا توجد رسائل بعد.. ابدأ بالتحية!</string>
+    <string name="chat_online">متصل الآن</string>
+    <string name="chat_offline">غير متصل</string>
+    <string name="chat_photo_label">صورة</string>
+    <string name="delete_conversation_title">حذف المحادثة؟</string>
+    <string name="delete_conversation_message">سيؤدي هذا إلى حذف جميع الرسائل وإلغاء التطابق مع هذا المستخدم.</string>
+
+    <!-- الإبلاغ والملف الشخصي -->
+    <string name="profile_about_header">نبذة عني</string>
+    <string name="profile_no_bio">لا توجد نبذة شخصية بعد</string>
+    <string name="action_report">إبلاغ</string>
+    <string name="action_unmatch">إلغاء التطابق</string>
+    <string name="report_dialog_title">الإبلاغ عن المستخدم</string>
+    <string name="report_reason_photos">صور غير لائقة</string>
+    <string name="report_reason_behavior">سلوك غير لائق</string>
+    <string name="report_reason_fake">حساب مزيف</string>
+    <string name="report_submitted_msg">تم إرسال البلاغ بنجاح، شكراً لك</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_preferences">تفضيلات البحث</string>
+    <string name="settings_edit_profile">تعديل الملف الشخصي</string>
+    <string name="settings_add_photo">إضافة صورة</string>
+    <string name="settings_age_range">نطاق العمر المفضل</string>
+    <string name="settings_show_me">إظهار</string>
+    <string name="settings_distance">نطاق المسافة</string>
+    <string name="settings_save">حفظ التغييرات</string>
+    <string name="settings_logout">تسجيل الخروج</string>
+    <string name="settings_delete_account">حذف حسابي نهائياً</string>
+    <string name="logout_dialog_title">تسجيل الخروج؟</string>
+    <string name="logout_dialog_message">هل ترغب في تسجيل الخروج من حسابك الحالي؟</string>
+    <string name="delete_account_dialog_title">حذف الحساب نهائياً؟</string>
+    <string name="delete_account_dialog_message">سيتم حذف جميع بياناتك وصورك وتطابقاتك ومحادثاتك بشكل دائم.</string>
+    <string name="action_confirm_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_ok">حسناً</string>
+    <string name="min_one_photo_error">يجب الاحتفاظ بصورة واحدة على الأقل</string>
+    <string name="max_six_photos_msg">الحد الأقصى هو 6 صور</string>
+</resources>
